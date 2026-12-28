@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WebデザイナーCHIHARU SAKAMOTO ポートフォリオ">
+  <meta property="og:url" content="URLが入る">
+  <meta property="og:description" content="CHIHARU SAKAMOTOのポートフォリオサイトです。">
+  <meta property="og:image" content="img/ogp.png">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="CHIHARU SAKAMOTOのポートフォリオサイトです">
+  <title>CHIHARU SAKAMOTO ポートフォリオ</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Material+Icons+Outlined" rel="stylesheet">
+  <link href="css/ress.css" media="all" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="./bxslider-4-4.2.17/dist/jquery.bxslider.css">
+  <link href="css/style.css" media="all" rel="stylesheet" type="text/css">
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="canonical" href="URLが入る">
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <!-- header -->
+    <header class="header ">
+      <div class="container">
+        <h1 class="header-logo">
+          <a href="index.html">CHIHARU SAKAMOTO</a>
+        </h1>
+        <nav class="gnav">
+          <ul class="gnav-list">
+            <li class="gnav-item"><a href="index.html#works">WORKS</a></li>
+            <li class="gnav-item"><a href="index.html#skill">SKILL</a></li>
+            <li class="gnav-item"><a href="index.html#about">ABOUT</a></li>
+            <li class="gnav-item"><a href="index.html#contact">CONTACT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- /header -->
+
+    <main class="content">
+
+      <article class="article">
+        <div class="article-container">
+          <h2 class="article-title">パチンコホール 販促POP制作</h2>
+          <div class="article-body">
+            <div class="pop-slider">
+              <div><img src="img/pop01.webp" alt="販促POP 1"></div>
+              <div><img src="img/pop02.webp" alt="販促POP 2"></div>
+              <div><img src="img/pop03.webp" alt="販促POP 3"></div>
+              <div><img src="img/pop04.webp" alt="販促POP 4"></div>
+            </div>
+            <p>実務の中で制作した販促POPです。掲示場所や用途に応じて情報の優先順位を整理し、短時間で内容が伝わるデザインを意識しました。視認性と訴求力の両立を目指し、文字や配色、レイアウトを工夫しています。</p>
+            <h3>作品概要</h3>
+            <ul>
+              <li>担当範囲：デザイン制作</li>
+              <li>制作時期：業務内で随時制作</li>
+              <li>使用ツール：Photoshop</li>
+              <li>制作物：販促POP 4点</li>
+            </ul>
+            <h3>制作背景</h3>
+            <p>パチンコホール勤務時に、店内掲示用の販促POPを制作しました。<br>
+              イベント告知や商品訴求など、来店されたお客様へ情報を分かりやすく伝えることを目的としています。</p>
+            <h3>工夫した点</h3>
+            <p>限られたスペースの中で情報が伝わるよう、文字サイズや配色にメリハリを付けて視認性を高めました。<br>
+              また、遠くからでも目を引くレイアウトを意識し、内容に応じて写真や装飾の見せ方を工夫しています。</p>
+          </div>
+          <div class="home-link">
+            <a href="./#works">Works一覧へ</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="page-top" id="js-page-top">
+        <span class="material-icons-outlined">expand_less</span>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="copyright">© CHIHARU SAKAMOTO</div>
+    </footer>
+    <!-- /footer -->
+
+  </div>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+
+  <script src="bxslider-4-4.2.17/dist/jquery.bxslider.min.js"></script>
+
+  <script>
+    $(function () {
+      $('.pop-slider').bxSlider({
+        mode: 'fade',
+        auto: true,
+        controls: true,
+        pager: true,
+        pause: 6000,
+        speed: 800
+      });
+    });
+  </script>
+</body>
+
+</html>
